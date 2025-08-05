@@ -1,0 +1,59 @@
+# Build artifacts
+bin/
+obj/
+out/
+
+# User secrets
+secrets.json
+*.pfx
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# AWS
+.aws/
+
+# Temporary files
+tmp/
+temp/
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Node.js (if any frontend tooling)
+node_modules/
+npm-debug.log*
+
+# SSL certificates
+*.crt
+*.key
+*.pem
+
+# Backup files
+*.bak
+*.backup
