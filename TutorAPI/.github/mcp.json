@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "tutor-ui": {
+      "type": "http",
+      "url": "https://gitmcp.io/pragatss/tutor"
+    }
+  }
+}

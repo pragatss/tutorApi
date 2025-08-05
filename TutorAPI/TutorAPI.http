@@ -1,0 +1,6 @@
+@TutorAPI_HostAddress = http://localhost:5248
+
+GET {{TutorAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
